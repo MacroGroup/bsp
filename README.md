@@ -4,9 +4,9 @@ This repository contains scripts for creating boot images used with debug boards
 
 ## Build System Components
 *(Component versions may vary per board)*
-- **[barebox](https://barebox.org/) 2026.10+** (bootloader)
+- **[barebox](https://barebox.org/) 2026.11+** (bootloader)
 - **[buildroot](https://buildroot.org/) 2026.05+** (root filesystem generator)
-- **[linux](https://kernel.org/) 7.2+** (Linux kernel)
+- **[linux](https://kernel.org/) 7.3+** (Linux kernel)
 
 ---
 
